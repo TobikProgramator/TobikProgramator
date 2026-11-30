@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Hi, I'm Tobiáš. Finance at VŠE Prague, data engineering and Python">
+  <defs><pattern id="s" width="80" height="260" patternUnits="userSpaceOnUse"><rect width="80" height="260" fill="#14213a"/><rect width="40" height="260" fill="#182844"/></pattern></defs>
+  <rect width="1200" height="260" fill="url(#s)"/>
+  <text x="600" y="135" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#eef3fa">Hi, I'm Tobiáš</text>
+  <text x="600" y="192" text-anchor="middle" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" letter-spacing="3" fill="#a6c6ff">FINANCE @ VŠE PRAGUE · DATA ENGINEERING AND PYTHON</text>
+</svg>
