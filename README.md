@@ -63,7 +63,7 @@ My team of **three AI agents** on a cloud server, which I reach over Telegram. O
       <p><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>Next.js</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Campusello</h3>
+      <h3><a href="https://github.com/TobikProgramator/Campusello">Campusello</a></h3>
       <p>A Czech budgeting app for students that works out how much you can spend today. Existing apps weren't cutting it for me, so I made my own. In development.</p>
       <p><code>Vue 3</code> <code>TypeScript</code> <code>FastAPI</code> <code>SQLite</code></p>
     </td>
