@@ -51,14 +51,14 @@ My team of **three AI agents** on a cloud server, which I reach over Telegram. O
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>My Financial Terminal</h3>
+      <h3><a href="https://github.com/TobikProgramator/My_Financial_Terminal">My Financial Terminal</a></h3>
       <p>A research terminal for markets, macro data and Czech housing. It validates each batch before storing it, and a failed source keeps its last good data. For research and learning, not investment advice.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>DevFactory</h3>
+      <h3><a href="https://github.com/TobikProgramator/DevFactory">DevFactory</a></h3>
       <p>A self-hosted studio of AI agents. You describe a product, and they plan it, build it in isolated Docker sandboxes, review it and test it. In development.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>Next.js</code></p>
     </td>
